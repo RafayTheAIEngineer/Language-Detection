@@ -1,6 +1,8 @@
 import streamlit as st 
 import requests
 
+st.set_page_config(page_title="AI-Language-Detection", page_icon="🙍‍♂️", layout="wide")
+
 st.sidebar.title('🌏Language Detection App')
 st.sidebar.write('Type any text in this app and our app will recognize its language!')
 st.sidebar.info('FastAPI Backend + Streamlit Frontend')
@@ -13,7 +15,7 @@ if st.button('Recognize Language🚀'):
     if user_text:
         st.success(f'You have written: {user_text}')
 
-        api_url = 'http://127.0.0.1:8000/detect-language'
+        api_url = 'https://language-detection-api-nqyv.onrender.com/detect-language'
 
         data = {
             'text' : user_text
